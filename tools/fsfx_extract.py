@@ -71,7 +71,9 @@ def yuv_to_rgb(c):
 def write_portrait(path, data):
     """32 palette entries then 64x64 pixels, one byte each."""
     pal = b''.join(yuv_to_rgb(c) for c in struct.unpack_from('<32H', data))
-    rows = b''.join(b'\0' + data[64 + y * 64:128 + y * 64] for y in range(64))
+    pixels = bytearray(4096)
+    pixels[0::2], pixels[1::2] = data[65::2], data[64::2]    # left pixel is the high byte
+    rows = b''.join(b'\0' + pixels[y * 64:y * 64 + 64] for y in range(64))
     def chunk(tag, body):
         return struct.pack('>I', len(body)) + tag + body + struct.pack('>I', zlib.crc32(tag + body))
     with open(path, 'wb') as f:

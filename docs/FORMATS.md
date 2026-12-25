@@ -31,7 +31,7 @@ The data follows, packed in record order with no padding.
 | kind | |
 |---|---|
 | 0 | one voice clip, ADPCM mono, low nibble first, 31468 Hz |
-| 1 | speaker portrait: 32 u16 palette entries (Y8 U4 V4), then 64x64 pixels, a byte each |
+| 1 | speaker portrait: 32 u16 palette entries (Y8 U4 V4), then 64x64 pixels, a byte each, left pixel in the high byte of each u16 |
 | 2 | looping BGM, same ADPCM |
 
 Portrait position: 0 top left, 1 top right, 2 bottom left, 3 bottom right.
