@@ -11,8 +11,8 @@ Menus, items, shops, battles and spells with a revised wording, based on hasnopa
 English staff roll
 Apply it to the ORIGINAL Track 02, not to a disc that is already patched. Start from the disc
 or an in-game save, as old emulator save states still hold the old text.
-Tested in Mednafen: the start, menus, a shop, battles and the ending. Not tested there: saving
-and loading, most spells, and the stages in between. Not tested on a real PC-FX.
+Tested in Mednafen: the start, menus, a shop, battles, saving and loading, and the ending.
+Not tested there: most spells, and the stages in between. Not tested on a real PC-FX.
 How it works: docs/PCFX_TRANSLATION_TECHNICAL.md
 
 Release 2: 03/03/2021

@@ -526,7 +526,9 @@ list, weapon window, a shop, settings, battles with and without animation, the o
 dark, and the last stage from its first turn through both fights with the last boss, films 10 to 12 and all pages of the staff roll. Save
 states were edited to get there quickly.
 
-**Not tested in Mednafen:** writing and reading a save, most spells and items, and the stages between the first and the last. The
+Saving and loading in the game work too; Djlpap tested them.
+
+**Not tested in Mednafen:** most spells and items, and the stages between the first and the last. The
 rest was run only in this project's own emulation. It has not been run on a console.
 
 **Limits**
