@@ -4,6 +4,17 @@ Farland Story FX English Translation by Djlpap 2021
 There is an updated translation that has fixed some of the text issues by hasnopants:
 https://romhack.ing/database/content/entry/3BAn4gzlRzKufRgCTLPnTQ/farland-story-fx-english-translation
 
+Patch v4: 26/12/2026
+File: farland-story-fx-english-v4.xdelta
+English message boxes over all voiced speech (177 scenes) and subtitles for all 12 films
+Menus, items, shops, battles and spells with a revised wording, based on hasnopants' R4
+English staff roll
+Apply it to the ORIGINAL Track 02, not to a disc that is already patched. Start from the disc
+or an in-game save, as old emulator save states still hold the old text.
+Tested in Mednafen: the start, menus, a shop, battles and the ending. Not tested there: saving
+and loading, most spells, and the stages in between. Not tested on a real PC-FX.
+How it works: docs/PCFX_TRANSLATION_TECHNICAL.md
+
 Release 2: 03/03/2021
 Fixed a few strings that incorrectly displayed
 Added missing magic strings
@@ -25,6 +36,9 @@ You can edit the graphics using Tile Molester on the main ISO file.
 
 MD5 checksum values:
 --------------------------------------
+farland-story-fx-english-v4.xdelta 1ab6207b177566c313a2100296bbbc2d (Patch v4)
+02 Farland Story FX [FXNHE628] (J).iso bf872acb2cf76fffd773e53331d9d6d3 (Translated v4)
+
 FSFX_Eng_R2.xdelta f89b9cf155be854ec5329def44ac3b95 (Release 2)
 02 Farland Story FX [FXNHE628] (J).iso abb9fa416be4d8c0e1414601fcf19b64 (Translated Release 2)
 
