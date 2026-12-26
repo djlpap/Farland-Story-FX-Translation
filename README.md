@@ -1,4 +1,4 @@
-Farland Story FX English Translation by Djlpap 2021
+Farland Story FX English Translation by Djlpap 2026
 ----------------------------------------------------
 
 There is an updated translation that has fixed some of the text issues by hasnopants:
